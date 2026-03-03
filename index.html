@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: grid;
+            place-items: center;
+            height: 90vh;
+            background: radial-gradient(circle at top right, #2c0b4a, #0d0d0d);
+
+        }
+
+        .contenu{
+            border: none;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+        
+            box-shadow: 1px 1px 50px aqua;
+            animation: respire 2s;
+        }
+
+        @keyframes respire {
+            from{
+                transform: scale(0);
+            }
+            to{
+                transform: scale(1);
+            }
+            
+        }
+
+        h1{
+            color: aqua;
+        }
+
+        .butt{
+            border: none;
+            padding: 16px;
+            border-radius: 10px;
+            margin-top: 10px;
+            background: green;
+            box-shadow: 1px 1px 20px green;
+            font-weight: bold;
+            margin-bottom: 10px;
+
+        }
+        label{
+            color: red;
+            cursor: pointer;
+            user-select: none;
+            margin-top: -5px;
+            font-size: 20px;
+
+        }
+        
+
+        input:checked + label{
+            color: green;
+            
+            
+        }
+        .ll{
+            text-align: center;
+        }
+        @media(max-width: 720px){
+            .contenu{
+                margin: 30px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <audio controls="controls" autoplay="autoplay" loop="loop" style="display: none;">
+        <source src="3_Minute_Timer_-_Relaxing_Music(128k).m4a">
+    </audio>
+        <section class="contenu">
+        <h1>Bienvenue au Masqué Quiz ! <br>
+            15 Questions
+        </h1>
+
+        <form action="index1.html">
+            <div class="ll">
+            <input type="checkbox" required id="check">
+            <label for="check">Je suis prêt(e)</label>
+            </div>
+            <br>
+            <button class="butt">COMMENCER</button>
+        </form>
+    </section>
+</body>
+</html>
